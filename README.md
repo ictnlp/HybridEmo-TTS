@@ -102,14 +102,12 @@ By default, the script looks for CosyVoice at `third_party/CosyVoice`. Use `--co
 If you use HybridEmo in your research, please cite our paper:
 
 ```bibtex
-@misc{zhou2026sequentialtrajectoriessimultaneousblending,
-  title={HybridEmo: Multi-Emotion Modeling for Instruction-Following TTS},
-  author={Yan Zhou and Yun Hong and Yang Feng},
-  year={2026},
-  eprint={2608.30325},
-  archivePrefix={arXiv},
-  primaryClass={cs.CL},
-  url={https://arxiv.org/abs/2608.30325},
+@inproceedings{zhou2027hybridemo,
+  title     = {{HybridEmo}: Multi-Emotion Modeling for Instruction-Following {TTS}},
+  author    = {Zhou, Yan and Hong, Yun and Feng, Yang},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027},
+  url       = {https://arxiv.org/abs/2608.30325}
 }
 ```
 
