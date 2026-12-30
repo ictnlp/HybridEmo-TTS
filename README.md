@@ -32,8 +32,8 @@ The inference code is based on [CosyVoice](https://github.com/QwenAudio/CosyVoic
 
 ```bash
 # Clone HybridEmo together with the pinned CosyVoice submodule.
-git clone --recursive https://github.com/ictnlp/HybridEmo.git
-cd HybridEmo
+git clone --recursive https://github.com/ictnlp/HybridEmo-TTS.git
+cd HybridEmo-TTS
 
 conda create -n hybridemo python=3.10 -y
 conda activate hybridemo
