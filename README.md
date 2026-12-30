@@ -1,4 +1,4 @@
-# HybridEmo
+# HybridEmo-TTS
 
 > [Yan Zhou](https://zhouyan19.github.io/zhouyan/), [Yun Hong](https://hongyun2002.github.io/), [Yang Feng](https://people.ucas.edu.cn/~yangfeng)
 
@@ -7,7 +7,7 @@
   <a href="https://zhouyan19.github.io/HybridEmo-demo/"><img src="https://img.shields.io/badge/Demo-HybridEmo-blue.svg?logo=github" alt="Demo"></a>
   <a href="https://huggingface.co/collections/ICTNLP/hybridemo"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-Collection-FFD21E.svg" alt="Hugging Face Collection"></a>
 </p>
-Official repository for paper "HybridEmo: Multi-Emotion Modeling for Instruction-Following TTS".
+Official repository for AAAI 2027 paper "HybridEmo: Multi-Emotion Modeling for Instruction-Following TTS".
 
 ## 💡 Overview
 
